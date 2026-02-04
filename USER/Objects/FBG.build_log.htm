@@ -1,0 +1,83 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: l yk, sztu, LIC=UJWP0-BSFF3-EVQ1R-KP9EV-MS34I-EYY5F
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.43.0.0
+Toolchain Path:  D:\keil\Keil_v5\ARM\ARMCOMPILER5\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.24.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+C:\Users\yk\Desktop\laser\FBG(2025-12-16-1)_4ADC_demo\FBG(2025-10-24-2)\USER\FBG.uvprojx
+Project File Date:  11/24/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil\Keil_v5\ARM\ARMCOMPILER5\Bin'
+Build target 'Target 1'
+compiling timer.c...
+compiling init.c...
+compiling stm32f4xx_it.c...
+compiling max5113.c...
+compiling main.c...
+compiling spi.c...
+compiling dataconst.c...
+compiling peak_detection.c...
+peak_detection.c(55): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(threshold>0.15) return;
+peak_detection.c(70): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		if((adc_norvec[i]>front||adc_norvec[i]==front)&&(adc_norvec[i]>back||adc_norvec[i]==back)&&adc_norvec[i]>0.5){
+peak_detection.c(57): warning:  #177-D: variable "lasti"  was declared but never referenced
+  	int lasti = -INTERVAL;
+peak_detection.c: 3 warnings, 0 errors
+compiling adc.c...
+adc.c(121): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+    TEC_Vol = (TEC_Vol * 2.4 / 4095.0);    // ADC 12bit
+adc.c(123): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+    Rth = 25000 * TEC_Vol / (2.5 - TEC_Vol);
+adc.c(137): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+    TEC_Vol = (TEC_Vol * 3 / 4095.0);    // ADC 12bit
+adc.c(133): warning:  #177-D: variable "Rth"  was declared but never referenced
+    float Rth = 0.0;
+adc.c: 4 warnings, 0 errors
+linking...
+Program Size: Code=16804 RO-data=123268 RW-data=72 ZI-data=38480  
+FromELF: creating hex file...
+".\Objects\FBG.axf" - 0 Error(s), 7 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.2.0.pack
+                ARM::CMSIS@6.2.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.1
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.1.1.pack
+                Keil::STM32F4xx_DFP@3.1.1
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  D:/keil/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.1
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
